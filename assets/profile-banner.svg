@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">Syed Sazwan B - Software Developer | AI &amp; Data Science Student</title>
+  <desc id="bannerDesc">Dark luxury GitHub profile banner featuring Syed Sazwan B, Software Developer | AI &amp; Data Science Student, Dream &#x2022; Build &#x2022; Innovate.</desc>
+
+  <defs>
+    <!-- Primary Canvas Gradient -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07060C" />
+      <stop offset="48%" stop-color="#0D0B14" />
+      <stop offset="100%" stop-color="#140F26" />
+    </linearGradient>
+
+    <!-- Ambient Radial Glows -->
+    <radialGradient id="purpleGlow" cx="22%" cy="28%" r="55%">
+      <stop offset="0%" stop-color="#5B21B6" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#312E81" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0D0B14" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orbitalGlow" cx="82%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.24" />
+      <stop offset="50%" stop-color="#4338CA" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0D0B14" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="blueAccentGlow" cx="88%" cy="24%" r="28%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#0D0B14" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Stroke & Accent Gradients -->
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED" />
+      <stop offset="60%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+
+    <linearGradient id="orbitStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0.08" />
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#7C3AED" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.40" />
+    </linearGradient>
+
+    <linearGradient id="pillBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.55" />
+    </linearGradient>
+
+    <!-- Subtle Dot Grid Pattern -->
+    <pattern id="dotGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#A855F7" fill-opacity="0.11" />
+    </pattern>
+
+    <!-- Soft Glow Filters -->
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="textGlow" x="-10%" y="-20%" width="120%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.65  0 0 0 0 0.33  0 0 0 0 0.97  0 0 0 0.22 0" result="violetShadow" />
+      <feMerge>
+        <feMergeNode in="violetShadow" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1280" height="340" rx="16" ry="16" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Background & Ambient Glows -->
+    <rect x="0" y="0" width="1280" height="340" fill="url(#bgGradient)" />
+    <rect x="0" y="0" width="1280" height="340" fill="url(#dotGrid)" />
+    <rect x="0" y="0" width="1280" height="340" fill="url(#purpleGlow)" />
+    <rect x="0" y="0" width="1280" height="340" fill="url(#orbitalGlow)" />
+    <rect x="0" y="0" width="1280" height="340" fill="url(#blueAccentGlow)" />
+
+    <!-- Subtle Architectural Hairlines -->
+    <line x1="0" y1="54" x2="1280" y2="54" stroke="#6366F1" stroke-opacity="0.08" stroke-width="1" />
+    <line x1="0" y1="286" x2="1280" y2="286" stroke="#8B5CF6" stroke-opacity="0.08" stroke-width="1" />
+    <line x1="780" y1="0" x2="780" y2="340" stroke="#6366F1" stroke-opacity="0.06" stroke-width="1" />
+
+    <!-- Top Edge Accent Glow Line -->
+    <rect x="0" y="0" width="1280" height="2" fill="url(#accentLine)" fill-opacity="0.65" />
+
+    <!-- Tasteful Sparse Starfield -->
+    <g fill="#E2E8F0">
+      <circle cx="145" cy="42" r="1.1" fill-opacity="0.28" />
+      <circle cx="420" cy="36" r="1.3" fill-opacity="0.22" />
+      <circle cx="670" cy="74" r="1.0" fill-opacity="0.25" />
+      <circle cx="835" cy="44" r="1.4" fill="#38BDF8" fill-opacity="0.38" />
+      <circle cx="945" cy="86" r="1.1" fill-opacity="0.32" />
+      <circle cx="1188" cy="64" r="1.5" fill="#C084FC" fill-opacity="0.38" />
+      <circle cx="1215" cy="252" r="1.2" fill-opacity="0.28" />
+      <circle cx="892" cy="296" r="1.3" fill="#38BDF8" fill-opacity="0.30" />
+      <circle cx="545" cy="306" r="1.0" fill-opacity="0.20" />
+    </g>
+
+    <!-- Right-Side Space Orbital & Neural Constellation Geometry -->
+    <g transform="translate(1035, 172)">
+      <!-- Outer Subtle Ring -->
+      <circle cx="0" cy="0" r="136" fill="none" stroke="#4F46E5" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 8" />
+      <circle cx="0" cy="0" r="96" fill="none" stroke="#7C3AED" stroke-opacity="0.18" stroke-width="1" />
+
+      <!-- Tilted Orbital Ellipses -->
+      <ellipse cx="0" cy="0" rx="164" ry="52" transform="rotate(-22)" fill="none" stroke="url(#orbitStroke)" stroke-width="1.4" />
+      <ellipse cx="0" cy="0" rx="138" ry="44" transform="rotate(26)" fill="none" stroke="url(#orbitStroke)" stroke-width="1.1" />
+
+      <!-- Central Subtle Core Node -->
+      <circle cx="0" cy="0" r="24" fill="#1E1B4B" fill-opacity="0.65" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1.2" />
+      <circle cx="0" cy="0" r="6" fill="#C084FC" filter="url(#softGlow)" />
+
+      <!-- Constellation Connections -->
+      <g stroke="#8B5CF6" stroke-opacity="0.26" stroke-width="1">
+        <line x1="0" y1="0" x2="-92" y2="-48" />
+        <line x1="0" y1="0" x2="108" y2="-62" />
+        <line x1="0" y1="0" x2="98" y2="54" />
+        <line x1="0" y1="0" x2="-78" y2="66" />
+        <line x1="-92" y1="-48" x2="108" y2="-62" stroke-opacity="0.14" />
+      </g>
+
+      <!-- Orbital Nodes -->
+      <circle cx="108" cy="-62" r="4.5" fill="#38BDF8" filter="url(#softGlow)" />
+      <circle cx="-92" cy="-48" r="3.5" fill="#A855F7" filter="url(#softGlow)" />
+      <circle cx="98" cy="54" r="3.5" fill="#C084FC" filter="url(#softGlow)" />
+      <circle cx="-78" cy="66" r="3" fill="#6366F1" />
+      <circle cx="-142" cy="14" r="2.5" fill="#38BDF8" fill-opacity="0.7" />
+    </g>
+
+    <!-- Subtle Futuristic Coding Symbols -->
+    <g font-family="Consolas, 'SF Mono', 'Courier New', monospace" font-weight="600" fill-opacity="0.20">
+      <text x="845" y="102" font-size="15" fill="#C084FC">&lt;/&gt;</text>
+      <text x="1174" y="128" font-size="15" fill="#38BDF8">{ }</text>
+      <text x="832" y="254" font-size="13" fill="#818CF8">// AI &amp; DS</text>
+      <text x="1152" y="274" font-size="13" fill="#A855F7">01 &#x2022; 10</text>
+    </g>
+
+    <!-- Left Accent Bar Above Name -->
+    <rect x="88" y="88" width="56" height="3.5" rx="2" fill="url(#accentLine)" />
+
+    <!-- Dominant Developer Name -->
+    <text x="88" y="152" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-0.6" fill="#F8FAFC" filter="url(#textGlow)">Syed Sazwan B</text>
+
+    <!-- Headline Subtitle -->
+    <text x="90" y="196" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="0.3" fill="#C4B5FD">Software Developer | AI &amp; Data Science Student</text>
+
+    <!-- Sleek Tagline Pill -->
+    <g transform="translate(88, 224)">
+      <rect x="0" y="0" width="292" height="36" rx="18" fill="#131026" fill-opacity="0.88" stroke="url(#pillBorder)" stroke-width="1.2" />
+      <circle cx="20" cy="18" r="3" fill="#38BDF8" filter="url(#softGlow)" />
+      <text x="34" y="23" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="1.6" fill="#E2E8F0">Dream &#x2022; Build &#x2022; Innovate</text>
+    </g>
+
+    <!-- Crisp Outer Border -->
+    <rect x="0.75" y="0.75" width="1278.5" height="338.5" rx="15.5" ry="15.5" fill="none" stroke="url(#borderGrad)" stroke-width="1.5" />
+  </g>
+</svg>

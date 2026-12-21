@@ -1,11 +1,11 @@
 <div align="center">
 
-<!-- Animated Capsule Render Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0b14,35:312e81,70:7c3aed,100:38bdf8&height=220&section=header&text=Syed%20Sazwan%20B&fontSize=46&fontColor=f8fafc&fontAlignY=38&desc=Software%20Developer%20%7C%20AI%20%26%20Data%20Science%20Student&descSize=18&descAlignY=58&descColor=c4b5fd&animation=fadeIn" width="100%" alt="Syed Sazwan B Header Banner" />
+<!-- Profile Header Banner -->
+<img src="assets/profile-banner.svg" width="100%" alt="Syed Sazwan B — Software Developer | AI &amp; Data Science Student" />
 
 <!-- Typing SVG -->
 <a href="https://github.com/syedsazwan">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3200&pause=1100&color=C084FC&center=true&vCenter=true&multiline=false&width=700&height=45&lines=Software+Developer+%7C+AI+%26+Data+Science+Student;Building+AI-Powered+Applications+%26+Intelligent+Systems;Full-Stack+Engineering+%7C+Practical+Problem-Solving" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=3200&pause=1100&color=C084FC&center=true&vCenter=true&multiline=false&width=760&height=48&lines=Software+Developer+%7C+AI+%26+Data+Science+Student;Building+AI-Powered+Applications+%26+Intelligent+Systems;Full-Stack+Engineering+%7C+Practical+Problem-Solving" alt="Typing SVG" />
 </a>
 
 <br />
